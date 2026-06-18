@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h2>📊 Internship Dashboard</h2>
+
+        <button onclick="logout()">Logout</button>
+    </div>
+
+    <!-- Condition Checker -->
+
+    <div class="card">
+        <h2>📘 Condition Checker</h2>
+
+        <input
+        type="number"
+        id="marks"
+        placeholder="Enter Marks">
+
+        <button onclick="checkGrade()">
+            Check
+        </button>
+
+        <h3 id="gradeResult"></h3>
+    </div>
+
+    <!-- Random Number Generator -->
+
+    <div class="card">
+        <h2>🎲 Random Number Generator</h2>
+
+        <button onclick="generateRandom()">
+            Generate
+        </button>
+
+        <div id="randomBox">
+            0
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
